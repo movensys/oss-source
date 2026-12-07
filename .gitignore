@@ -1,0 +1,9 @@
+# Source archives and binaries are published as Release assets, not committed.
+*.tar.gz
+*.tgz
+*.tar.xz
+*.zip
+*.ko
+*.deb
+*.rtdll
+*.img
