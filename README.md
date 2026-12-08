@@ -14,7 +14,7 @@ your product and version.
 
 | Release tag | Component | Product / version | License |
 |---|---|---|---|
-| _example: `lmx-kernel-5.15.44-rt`_ | _Linux kernel 5.15.44 with PREEMPT_RT patch_ | _LMX x.y_ | _GPL-2.0_ |
+| _`wmx3-nic-driver-linux-3.7`_ | _WMX3 Nic Driver for Linux v3.7 source_ | _LMX 3.7_ | _GPL-2.0_ |
 
 Each archive contains:
 
