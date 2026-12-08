@@ -35,7 +35,7 @@ If you received a Movensys product that includes one of these components
 and you cannot download the archive, or you need the source code in
 another form, please contact us:
 
-- Email: `[contact address]`
+- [MOVENSYS Technical Support](https://movensys.com/en/support/tech_support_en/write)
 
 Please include the product name and version.
 
